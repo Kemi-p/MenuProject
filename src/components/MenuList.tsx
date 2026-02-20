@@ -17,7 +17,7 @@ export default function MenuList({ items, selectedId, onSelect }: MenuListProps)
 
   if (selectedId !== null) {
     const selectedItem: MenuItem | undefined = items.find((item: MenuItem) => item.id === selectedId);
-    //fi d can return undefined if no item matches the selectedId, so we need to check for that before trying to render the selected item. If selectedItem is undefined, we can just return null or some fallback UI instead of trying to render a MenuCard with an undefined item.
+    //fi d can return undefined if no item matches the selectedId, so need to check for that before trying to render the selected item. If selectedItem is undefined, we can just return null or some fallback UI instead of trying to render a MenuCard with an undefined item.
     if (selectedItem !== undefined) {
       return (
         <div className="menu-list">
